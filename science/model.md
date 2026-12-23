@@ -24,7 +24,7 @@ Use $`0\lt\theta\lt\pi/2`$. In a round the contacts act on disjoint pairs. A sch
 For a classical record with probabilities $`P_x(y)`$, write
 
 ```math
-F=\sum_{y:P_p(y)>0}\frac{[\partial_x P_x(y)|_{x=p}]^2}{P_p(y)} .
+F=\sum_{y:P_p(y)\gt 0}\frac{[\partial_x P_x(y)|_{x=p}]^2}{P_p(y)} .
 ```
 
 Use the integral version for continuous outcomes. Maximizing over measurements gives the local quantum Fisher information. Every protocol processes the original thermal spins through a parameter-independent experiment, so $`F\le N/m`$. For example, one can condition on the initial energy string and use classical data processing.
@@ -67,3 +67,5 @@ z_x=c^2-ics(1-2x),\qquad |z_p|^2=(1-\lambda)(1-4m\lambda).
 Thus the phase changes at order $`\sqrt{\lambda}`$ and coherence decays at order $`\lambda`$ per contact. A gate that only mixes the one-excitation subspace and fixes the aligned states instead has multiplier $`c`$. It lacks the temperature-dependent phase used here.
 
 **Two-spin test.** Prepare the two sensors as a classical mixture of $`00`$ and $`11`$ with probabilities $`q,p`$. Every outgoing spin is thermal at calibration. Their excitation covariance is $`m\lambda^2`$, since their conditional means share the same input bit. The joint cost is positive. This is why the complete sample appears in the return requirement.
+
+[Theorems](README.md) · [Exact return](depth.md) · [Parallel limit](parallel-bound.md)
