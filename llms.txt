@@ -1,0 +1,23 @@
+# Bath-Preserving Thermometry
+
+Local estimation of a Gibbs excitation probability through calibrated partial SWAPs. The sample consists of fresh, independently prepared qubits. Return is imposed on their joint unconditional output at the nominal point. Settings are held fixed on differentiation. Correlation with the readout is allowed.
+
+## Results and proofs
+
+- [Overview](README.md) gives the physical question and the 30 percent example.
+- [Statements](science/README.md) distinguishes information per particle from the fraction of direct Fisher information. Both theorems assume vanishing exchange probability with a diverging expected exchange scale.
+- [Model](science/model.md) specifies calibration, layer sizes, resources, accessible channel and bath disturbance.
+- [Exact return](science/depth.md) proves the order in the number of rounds and the impossibility of exact return at two distinct temperatures.
+- [Leading coefficient](science/coefficient.md) explains why only the phase contribution can add coherently across rounds at small total exchange per chain.
+- [Parallel upper bound](science/parallel-bound.md) derives the variance budget and the optimized information inequality.
+- [Parallel construction](science/parallel-probe.md) gives the preparation, cost and readout attaining the sharp limit.
+
+## Study and verification
+
+- [Paris guide](learning/PARIS_BRIDGE.md) connects a worked score calculation and purification to the experiment.
+- [Milestones](learning/MILESTONES.md) maps the two proofs in thirty steps.
+- [Prior work](references/RELATED_WORK.md) records the models, shared techniques and scope.
+- [Bibliography](references/references.bib) gives source records.
+- [Finite examples](verification/README.md) explains how to run [the checks](verification/check.py).
+
+Do not infer a global temperature estimator, bath return conditional on the record or an exact coefficient at saturation from these results.
